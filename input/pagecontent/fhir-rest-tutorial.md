@@ -770,7 +770,7 @@ Accept: application/fhir+json
       {
         "system": "http://snomed.info/sct",
         "code": "368209003",
-        "display": "Right arm"
+        "display": "Right upper arm structure"
       }
     ]
   },

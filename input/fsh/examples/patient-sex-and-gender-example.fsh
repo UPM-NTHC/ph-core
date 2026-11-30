@@ -9,7 +9,7 @@ Description: "A synthetic patient with male administrative gender and separate r
 * gender = #male
 * birthDate = "1974-12-25"
 
-* extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446141000124107 "Identifies as female gender (finding)"
+* extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446141000124107 "Identifies as female gender"
 * extension[genderIdentity].extension[period].valuePeriod.start = "2001-05-06"
 * extension[genderIdentity].extension[comment].valueString = "Patient transitioned from male to female in 2001."
 

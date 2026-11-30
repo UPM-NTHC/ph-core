@@ -202,7 +202,7 @@ Description: "Dr. Maria Clara Santos, MD — Emergency Medicine Attending Physic
 * gender = #female
 * birthDate = "1985-05-15"
 
-* extension[sex].extension[value].valueCodeableConcept = $sct#248152002 "Female (finding)"
+* extension[sex].extension[value].valueCodeableConcept = $sct#248152002 "Female"
 * extension[sex].extension[type].valueCodeableConcept = http://loinc.org#76689-9 "Sex assigned at birth"
 
 * extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446141000124107 "Identifies as female gender"

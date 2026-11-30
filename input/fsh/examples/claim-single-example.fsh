@@ -18,7 +18,7 @@ Description: "Synthetic FHIR claim for Juan Dela Cruz's March 2025 outpatient fo
 * careTeam[0].sequence = 1
 * careTeam[=].provider = Reference(Practitioner/practitioner-single-example)
 * careTeam[=].responsible = true
-* careTeam[=].role = http://terminology.hl7.org/CodeSystem/claimcareteamrole#primary "Primary Provider"
+* careTeam[=].role = http://terminology.hl7.org/CodeSystem/claimcareteamrole#primary "Primary provider"
 
 * diagnosis[0].sequence = 1
 * diagnosis[=].diagnosisReference = Reference(Condition/condition-single-example)

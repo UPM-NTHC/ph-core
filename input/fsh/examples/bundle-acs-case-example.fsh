@@ -203,7 +203,7 @@ Description: "Dr. Maria Clara Santos, MD — Emergency Medicine Attending Physic
 * birthDate = "1985-05-15"
 
 * extension[sex].extension[value].valueCodeableConcept = $sct#248152002 "Female (finding)"
-* extension[sex].extension[type].valueCodeableConcept = http://loinc.org#76689-9 "Sex Assigned at Birth"
+* extension[sex].extension[type].valueCodeableConcept = http://loinc.org#76689-9 "Sex assigned at birth"
 
 * extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446141000124107 "Identifies as female gender"
 
@@ -257,7 +257,7 @@ Description: "Type 2 Diabetes Mellitus — Chronic condition of Miguel Reyes, di
 * category = $condition-category#problem-list-item "Problem List Item"
 * category.text = "Chronic Condition"
 
-* code = $sct#44054006 "Diabetes mellitus type 2"
+* code = $sct#44054006 "Type 2 diabetes mellitus"
 * code.text = "Type 2 Diabetes Mellitus"
 
 * subject = Reference(Patient/patient-acs-example)
@@ -352,7 +352,7 @@ Description: "Blood pressure — 160/95 mmHg (elevated) on arrival."
 * encounter = Reference(Encounter/encounter-ed-example)
 * effectiveDateTime = "2026-06-12T08:30:00+08:00"
 * performer = Reference(Practitioner/practitioner-ed-example)
-* bodySite = $sct#368209003 "Right arm"
+* bodySite = $sct#368209003 "Right upper arm structure"
 
 * component[0].code = $loinc#8480-6 "Systolic blood pressure"
 * component[=].valueQuantity = 160 'mm[Hg]' "mmHg"

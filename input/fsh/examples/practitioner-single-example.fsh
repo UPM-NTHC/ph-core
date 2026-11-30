@@ -28,7 +28,7 @@ Description: "Dr. Maria Clara Santos, MD, a licensed physician born on 1985-05-1
 * birthDate = "1985-05-15"
 
 * extension[sex].extension[value].valueCodeableConcept = $sct#248152002 "Female (finding)"
-* extension[sex].extension[type].valueCodeableConcept = http://loinc.org#76689-9 "Sex Assigned at Birth"
+* extension[sex].extension[type].valueCodeableConcept = http://loinc.org#76689-9 "Sex assigned at birth"
 
 * extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446141000124107 "Identifies as female gender"
 

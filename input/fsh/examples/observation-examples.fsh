@@ -25,7 +25,7 @@ Description: "Blood pressure observation for Juan Dela Cruz taken on 17 Septembe
 * performer = Reference(Practitioner/practitioner-single-example)
 * interpretation = $v3-ObservationInterpretation#L "Low"
 * interpretation.text = "Below low normal"
-* bodySite = $sct#368209003 "Right arm"
+* bodySite = $sct#368209003 "Right upper arm structure"
 * component[0].code = $loinc#8480-6 "Systolic blood pressure"
 * component[=].valueQuantity = 107 'mm[Hg]' "mmHg"
 * component[=].interpretation = $v3-ObservationInterpretation#N "Normal"

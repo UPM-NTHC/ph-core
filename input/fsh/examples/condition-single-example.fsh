@@ -5,7 +5,7 @@ Description: "Juan Dela Cruz has an active diagnosis of Type 2 Diabetes Mellitus
 * clinicalStatus = $condition-clinical#active "Active"
 * verificationStatus = $condition-ver-status#confirmed "Confirmed"
 * category = $condition-category#problem-list-item "Problem List Item"
-* code = $sct#44054006 "Diabetes mellitus type 2"
+* code = $sct#44054006 "Type 2 diabetes mellitus"
 * code.text = "Type 2 Diabetes Mellitus"
 * subject = Reference(Patient/patient-single-example)
 * encounter = Reference(Encounter/encounter-single-example)

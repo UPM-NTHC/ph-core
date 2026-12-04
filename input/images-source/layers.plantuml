@@ -32,21 +32,19 @@ package "Program-Specific IGs" as ProgramLayer #FFF3E0 {
 ' === PH CORE LAYER (Green) ===
 package "PH Core IG" as CoreLayer #E8F5E9 {
     rectangle CoreProfiles as "**Profiles**\nPatient, Practitioner, PractitionerRole\nOrganization, Location, HealthcareService\nEncounter, Observation, Condition\nProcedure, Immunization, AllergyIntolerance\nMedication (+ Request, Dispense,\nAdministration, Statement)\nServiceRequest, Task, Provenance, Claim"
-    rectangle CoreExtensions as "**Extensions**\nAddress: Barangay, City/Municipality,\nProvince, Region\nPatient: Indigenous status, Race,\nOccupation, Educational attainment,\nPWD disability registration"
-    rectangle CoreTerminology as "**Terminology**\nPSA: PSGC, PSOC, PSCED\nPH FDA CPR drugs, PRC\nIndigenous groups, disability types"
+    rectangle CoreExtensions as "**Extensions** (used by profiles)\nAddress: Barangay, City/Municipality,\nProvince, Region\nPatient: Indigenous status, Race,\nOccupation, Educational attainment,\nPWD disability registration"
+    rectangle CoreTerminology as "**Terminology**\nDraft local subsets:\nPSGC, PSOC, PSCED (PSA classifications)\nPH FDA CPR drugs, PRC\nIndigenous groups, disability types"
     rectangle CoreConformance as "**Identifiers and actors**\nPhilHealth ID, PhilSys ID\nPH Core Client, PH Core Server"
 }
 
 ' === R4 BASE LAYER (Blue) ===
-package "FHIR R4 Base" as BaseLayer #E3F2FD {
-    rectangle BaseResources as "**HL7 FHIR R4.0.1 resources**\nPatient, Practitioner, Organization,\nEncounter, Observation, Condition,\nMedication, Claim, ..."
-}
+rectangle "**FHIR R4 Base**\nHL7 FHIR R4.0.1 resources:\nPatient, Practitioner, Organization,\nEncounter, Observation, Condition,\nMedication, Claim, ..." as BaseResources #E3F2FD
 
 ' === RELATIONSHIPS ===
 DownstreamProfiles -down-|> CoreProfiles : derive from
 CoreProfiles -down-|> BaseResources : constrain
-CoreExtensions .right.> CoreProfiles : extend
-CoreTerminology .left.> CoreProfiles : bound to
+CoreExtensions .right.> CoreProfiles
+CoreProfiles .right.> CoreTerminology : bind to ValueSets
 CoreTerminology -[hidden]down- CoreConformance
 
 legend right

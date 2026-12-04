@@ -108,7 +108,7 @@ The context of PH Core within the set of FHIR Standards is shown in the diagram 
   }
 </style>
 <div class="ph-core-architecture-diagram">
-{{ layers_svg | remove: '<?xml version="1.0" encoding="us-ascii" standalone="no"?>' }}
+{% if layers_svg contains '<svg' %}{% assign layers_prolog = layers_svg | split: '<svg' | first %}{{ layers_svg | remove_first: layers_prolog }}{% endif %}
 </div>
 
 ### Usage

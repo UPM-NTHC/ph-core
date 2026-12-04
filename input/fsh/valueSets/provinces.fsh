@@ -5,7 +5,6 @@ Description: "All province values from the Philippine Standard Geographic Codes 
 * insert ShareableValueSet
 * ^url = "https://fhir.doh.gov.ph/phcore/ValueSet/provinces"
 * ^version = "1Q-2026"
-* ^experimental = true
 
 * $PSGC#0102800000 "Ilocos Norte"
 * $PSGC#0102900000 "Ilocos Sur"

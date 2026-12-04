@@ -3,6 +3,8 @@ Id: PSCED
 Title: "PSCED"
 Description: "The Philippine Standard Classification of Education."
 * insert ShareableCodeSystem
+// Mock codes, not real PSA codes: experimental until replaced (#444).
+* ^experimental = true
 * ^url = "https://psa.gov.ph/classification/psced/level"
 * ^version = "0.1.0"
 * ^content = #fragment

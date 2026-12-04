@@ -3,6 +3,8 @@ Id: PSOC
 Title: "PSOC"
 Description: "The Philippine Standard Occupational Classification."
 * insert ShareableCodeSystem
+// Mock codes, not real PSA codes: experimental until replaced (#444).
+* ^experimental = true
 * ^url = "https://psa.gov.ph/classification/psoc/unit"
 * ^version = "0.1.0"
 * ^content = #fragment

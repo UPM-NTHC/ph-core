@@ -1,6 +1,6 @@
 // CodeSystem: PHCoreDisabilityTypeCS
 // Description: Code system for types of disability as defined by the Philippine government for PWD registration.
-// TERMINOLOGY: These codes are examples at the moment and should be properly evaluated before strengthening the binding
+// TERMINOLOGY: Provisional local list (status = draft). Evaluate against the controlling Philippine classification before strengthening the binding.
 
 CodeSystem: PHCoreDisabilityTypeCS
 Id: ph-core-disability-type-cs

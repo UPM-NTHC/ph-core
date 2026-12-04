@@ -7,7 +7,6 @@ Description: "The Philippine Standard Geographic Code."
 * ^version = "1Q-2026"
 * ^content = #fragment
 * ^hierarchyMeaning = #part-of
-* ^experimental = true
 
 * #0100000000 "Region I (Ilocos Region)"
   * #0102800000 "Ilocos Norte"

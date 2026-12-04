@@ -5,7 +5,6 @@ Description: "The Barangay codes valueset includes all barangay values from the 
 * insert ShareableValueSet
 * ^url = "https://fhir.doh.gov.ph/phcore/ValueSet/barangays"
 * ^version = "1Q-2026"
-* ^experimental = true
 
 * $PSGC#0102801001 "Adams"
 * $PSGC#0102802001 "Bani"

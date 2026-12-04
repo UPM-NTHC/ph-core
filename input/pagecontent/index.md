@@ -108,7 +108,7 @@ The context of PH Core within the set of FHIR Standards is shown in the diagram 
   }
 </style>
 <div class="ph-core-architecture-diagram">
-{{ layers_svg | remove: '<?xml version="1.0" encoding="us-ascii" standalone="no"?>' }}
+{{ layers_svg | split: '<svg' | last | prepend: '<svg' }}
 </div>
 
 ### Usage

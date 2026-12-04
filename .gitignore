@@ -7,6 +7,5 @@ Thumbs.db
 /template
 /.asciidoctorconfig.adoc
 .vscode/settings.json
-.gitignore
 
 .github/.*.*

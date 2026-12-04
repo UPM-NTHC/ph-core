@@ -86,7 +86,7 @@ Description: "This profile localizes the FHIR R4 Organization resource to the Ph
     ownership 0..1 MS
 * type[ownership] ^short = "Nature of ownership (government or private)"
 * type[ownership] ^definition = "The legal right of an individual, group, corporation or government to the possession (ownership) of the facility (DOH-PhilHealth JAO 2021-0002 Annex B.1 Hospital Statistics #9)."
-* type[ownership] insert ObligationOptional
+* type[ownership] insert ObligationPopulateIfKnownHandle
 * type[ownership] from OrganizationOwnershipVS (required)
 * type[ownership].coding 1..*
 * type[ownership].coding.system 1..1

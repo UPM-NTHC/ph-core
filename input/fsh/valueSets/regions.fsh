@@ -5,7 +5,6 @@ Description: "The Region codes valueset includes all region values from the Phil
 * insert ShareableValueSet
 * ^url = "https://fhir.doh.gov.ph/phcore/ValueSet/regions"
 * ^version = "1Q-2026"
-* ^experimental = true
 
 * $PSGC#0100000000 "Region I (Ilocos Region)"
 * $PSGC#0200000000 "Region II (Cagayan Valley)"

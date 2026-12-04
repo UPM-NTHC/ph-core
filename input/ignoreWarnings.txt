@@ -4,9 +4,6 @@
 # (And include comments like this justifying why)
 # See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
 
-#   This is an experimental IG and does not require stable code systems
-MSG_EXPERIMENTAL
-
 #   The deprecation is caused by R5 validation, which cannot be suppressed.
 MSG_DEPENDS_ON_DEPRECATED
 
